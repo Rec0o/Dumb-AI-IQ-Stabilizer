@@ -1,0 +1,12 @@
+{
+  "id": "002-merge-intervals",
+  "title": "合并区间",
+  "difficulty": "medium",
+  "tags": [
+    "sorting",
+    "boundary"
+  ],
+  "source_file": "solution.py",
+  "entrypoint": "merge_intervals",
+  "timeout_sec": 10
+}

@@ -1,0 +1,12 @@
+{
+  "id": "003-parse-duration",
+  "title": "解析时长",
+  "difficulty": "medium",
+  "tags": [
+    "regex",
+    "validation"
+  ],
+  "source_file": "solution.py",
+  "entrypoint": "parse_duration",
+  "timeout_sec": 10
+}

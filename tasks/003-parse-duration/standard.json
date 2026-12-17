@@ -1,0 +1,66 @@
+{
+  "criteria": [
+    "single-unit seconds",
+    "single-unit minutes",
+    "all three units in order",
+    "duplicate units rejected",
+    "wrong order rejected",
+    "unknown unit rejected"
+  ],
+  "checks": [
+    {
+      "id": "S1",
+      "description": "seconds only",
+      "args": [
+        "45s"
+      ],
+      "kwargs": {},
+      "expected": 45
+    },
+    {
+      "id": "S2",
+      "description": "minutes only",
+      "args": [
+        "2m"
+      ],
+      "kwargs": {},
+      "expected": 120
+    },
+    {
+      "id": "S3",
+      "description": "all units in order",
+      "args": [
+        "1h1m1s"
+      ],
+      "kwargs": {},
+      "expected": 3661
+    },
+    {
+      "id": "S4",
+      "description": "duplicate unit is invalid",
+      "args": [
+        "1h1h"
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    },
+    {
+      "id": "S5",
+      "description": "wrong unit order is invalid",
+      "args": [
+        "1m1h"
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    },
+    {
+      "id": "S6",
+      "description": "unknown unit is invalid",
+      "args": [
+        "1x"
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    }
+  ]
+}

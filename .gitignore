@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.probe-write-test
+
+# 运行数据是本地状态，不默认进 git（data/README.md 会保留）
+data/*
+!data/README.md
+reports/*
+!reports/.gitkeep

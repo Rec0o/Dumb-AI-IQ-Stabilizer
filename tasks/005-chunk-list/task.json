@@ -1,0 +1,12 @@
+{
+  "id": "005-chunk-list",
+  "title": "列表分块",
+  "difficulty": "easy",
+  "tags": [
+    "boundary",
+    "validation"
+  ],
+  "source_file": "solution.py",
+  "entrypoint": "chunk_list",
+  "timeout_sec": 10
+}

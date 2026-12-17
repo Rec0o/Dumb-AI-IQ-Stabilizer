@@ -1,0 +1,56 @@
+{
+  "criteria": [
+    "empty input -> 0",
+    "negative even values included",
+    "non-int rejected with TypeError",
+    "bool rejected with TypeError"
+  ],
+  "checks": [
+    {
+      "id": "S1",
+      "description": "empty input returns 0",
+      "args": [
+        []
+      ],
+      "kwargs": {},
+      "expected": 0
+    },
+    {
+      "id": "S2",
+      "description": "includes negative even numbers",
+      "args": [
+        [
+          -4,
+          -3,
+          2
+        ]
+      ],
+      "kwargs": {},
+      "expected": -2
+    },
+    {
+      "id": "S3",
+      "description": "rejects non-int element",
+      "args": [
+        [
+          "a",
+          2
+        ]
+      ],
+      "kwargs": {},
+      "expect_error": "TypeError"
+    },
+    {
+      "id": "S4",
+      "description": "rejects bool element",
+      "args": [
+        [
+          true,
+          2
+        ]
+      ],
+      "kwargs": {},
+      "expect_error": "TypeError"
+    }
+  ]
+}

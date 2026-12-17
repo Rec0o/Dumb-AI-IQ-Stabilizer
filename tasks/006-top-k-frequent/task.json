@@ -1,0 +1,12 @@
+{
+  "id": "006-top-k-frequent",
+  "title": "前 K 个高频元素",
+  "difficulty": "medium",
+  "tags": [
+    "sorting",
+    "validation"
+  ],
+  "source_file": "solution.py",
+  "entrypoint": "top_k_frequent",
+  "timeout_sec": 10
+}

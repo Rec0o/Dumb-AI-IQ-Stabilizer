@@ -1,0 +1,65 @@
+{
+  "criteria": [
+    "empty -> empty",
+    "only separators -> empty",
+    "non-ASCII removed",
+    "punctuation becomes hyphen",
+    "non-str raises TypeError"
+  ],
+  "checks": [
+    {
+      "id": "S1",
+      "description": "empty string",
+      "args": [
+        ""
+      ],
+      "kwargs": {},
+      "expected": ""
+    },
+    {
+      "id": "S2",
+      "description": "only separators becomes empty",
+      "args": [
+        "---"
+      ],
+      "kwargs": {},
+      "expected": ""
+    },
+    {
+      "id": "S3",
+      "description": "accented letter is removed",
+      "args": [
+        "Café"
+      ],
+      "kwargs": {},
+      "expected": "caf"
+    },
+    {
+      "id": "S4",
+      "description": "underscore becomes hyphen",
+      "args": [
+        "A_B"
+      ],
+      "kwargs": {},
+      "expected": "a-b"
+    },
+    {
+      "id": "S5",
+      "description": "multiple spaces collapse",
+      "args": [
+        "Hello  World"
+      ],
+      "kwargs": {},
+      "expected": "hello-world"
+    },
+    {
+      "id": "S6",
+      "description": "non-string input is rejected",
+      "args": [
+        123
+      ],
+      "kwargs": {},
+      "expect_error": "TypeError"
+    }
+  ]
+}

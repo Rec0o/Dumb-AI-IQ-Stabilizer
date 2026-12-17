@@ -1,0 +1,12 @@
+{
+  "id": "004-slugify",
+  "title": "生成 slug",
+  "difficulty": "medium",
+  "tags": [
+    "regex",
+    "text"
+  ],
+  "source_file": "solution.py",
+  "entrypoint": "slugify",
+  "timeout_sec": 10
+}

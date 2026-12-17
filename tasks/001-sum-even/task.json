@@ -1,0 +1,12 @@
+{
+  "id": "001-sum-even",
+  "title": "偶数求和",
+  "difficulty": "easy",
+  "tags": [
+    "boundary",
+    "type-check"
+  ],
+  "source_file": "solution.py",
+  "entrypoint": "sum_even",
+  "timeout_sec": 10
+}

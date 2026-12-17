@@ -1,0 +1,112 @@
+{
+  "criteria": [
+    "empty -> []",
+    "k=0 -> []",
+    "ties by first appearance",
+    "at most k when fewer unique",
+    "negative k rejected",
+    "bool k rejected",
+    "non-int k rejected"
+  ],
+  "checks": [
+    {
+      "id": "S1",
+      "description": "empty input",
+      "args": [
+        [],
+        3
+      ],
+      "kwargs": {},
+      "expected": []
+    },
+    {
+      "id": "S2",
+      "description": "k zero",
+      "args": [
+        [
+          "x",
+          "y",
+          "x"
+        ],
+        0
+      ],
+      "kwargs": {},
+      "expected": []
+    },
+    {
+      "id": "S3",
+      "description": "tie broken by first appearance",
+      "args": [
+        [
+          "b",
+          "a",
+          "b",
+          "a"
+        ],
+        2
+      ],
+      "kwargs": {},
+      "expected": [
+        "b",
+        "a"
+      ]
+    },
+    {
+      "id": "S4",
+      "description": "fewer unique than k",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        5
+      ],
+      "kwargs": {},
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "S5",
+      "description": "negative k rejected",
+      "args": [
+        [
+          1,
+          2
+        ],
+        -1
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    },
+    {
+      "id": "S6",
+      "description": "bool k rejected",
+      "args": [
+        [
+          1,
+          2
+        ],
+        true
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    },
+    {
+      "id": "S7",
+      "description": "non-int k rejected",
+      "args": [
+        [
+          1,
+          2
+        ],
+        "2"
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    }
+  ]
+}

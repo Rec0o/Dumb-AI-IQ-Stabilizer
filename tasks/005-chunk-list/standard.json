@@ -1,0 +1,119 @@
+{
+  "criteria": [
+    "empty -> []",
+    "partial final chunk",
+    "size one",
+    "zero size rejected",
+    "negative size rejected",
+    "bool size rejected",
+    "string chunks"
+  ],
+  "checks": [
+    {
+      "id": "S1",
+      "description": "empty input",
+      "args": [
+        [],
+        2
+      ],
+      "kwargs": {},
+      "expected": []
+    },
+    {
+      "id": "S2",
+      "description": "chunk larger than input",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        4
+      ],
+      "kwargs": {},
+      "expected": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "S3",
+      "description": "size one",
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        1
+      ],
+      "kwargs": {},
+      "expected": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "id": "S4",
+      "description": "zero size is rejected",
+      "args": [
+        [
+          1,
+          2
+        ],
+        0
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    },
+    {
+      "id": "S5",
+      "description": "negative size is rejected",
+      "args": [
+        [
+          1,
+          2
+        ],
+        -1
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    },
+    {
+      "id": "S6",
+      "description": "bool size is rejected",
+      "args": [
+        [
+          1,
+          2
+        ],
+        true
+      ],
+      "kwargs": {},
+      "expect_error": "ValueError"
+    },
+    {
+      "id": "S7",
+      "description": "string chunks",
+      "args": [
+        "abcd",
+        2
+      ],
+      "kwargs": {},
+      "expected": [
+        "ab",
+        "cd"
+      ]
+    }
+  ]
+}

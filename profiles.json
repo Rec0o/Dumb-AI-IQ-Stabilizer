@@ -1,0 +1,40 @@
+{
+  "profiles": {
+    "demo-peak": {
+      "provider": "scripted",
+      "model": "demo-peak",
+      "effort": "high",
+      "script": "peak",
+      "script_claim_pass": true
+    },
+    "demo-normal": {
+      "provider": "scripted",
+      "model": "demo-normal",
+      "effort": "medium",
+      "script": "normal",
+      "script_claim_pass": true
+    },
+    "api-peak": {
+      "provider": "openai",
+      "model": "YOUR_MODEL",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0.0,
+      "reasoning_effort": "high",
+      "timeout_sec": 180,
+      "max_retries": 2,
+      "retry_wait_sec": 2
+    },
+    "api-normal": {
+      "provider": "openai",
+      "model": "YOUR_MODEL",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "temperature": 0.0,
+      "reasoning_effort": "medium",
+      "timeout_sec": 180,
+      "max_retries": 2,
+      "retry_wait_sec": 2
+    }
+  }
+}
